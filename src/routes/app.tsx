@@ -46,7 +46,7 @@ export const Route = createFileRoute("/app")({
   beforeLoad: () => {
     if (!getStoredToken()) throw redirect({ to: "/" });
   },
-  head: () => ({ meta: [{ title: "Your study space — Study Companion" }] }),
+  head: () => ({ meta: [{ title: "Your study space — PrepNest" }] }),
   component: Workspace,
 });
 
@@ -247,7 +247,7 @@ function Workspace() {
               className="flex min-w-0 items-center gap-2 p-1 text-base font-semibold tracking-tight"
             >
               <BookOpen size={19} className="shrink-0 text-primary" aria-hidden="true" />
-              <span className="truncate">Study Companion</span>
+              <span className="truncate">PrepNest</span>
             </Link>
             <button
               type="button"

@@ -23,7 +23,7 @@ export const Route = createFileRoute("/settings")({
   beforeLoad: () => {
     if (!getStoredToken()) throw redirect({ to: "/" });
   },
-  head: () => ({ meta: [{ title: "Settings — Study Companion" }] }),
+  head: () => ({ meta: [{ title: "Settings — PrepNest" }] }),
   component: SettingsPage,
 });
 

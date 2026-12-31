@@ -77,13 +77,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Study Companion" },
+      { title: "PrepNest" },
       {
         name: "description",
         content:
           "A calm study workspace for learning from your sources and remembering what matters.",
       },
-      { property: "og:title", content: "Study Companion" },
+      { property: "og:title", content: "PrepNest" },
       {
         property: "og:description",
         content:
